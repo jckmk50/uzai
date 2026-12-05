@@ -339,79 +339,18 @@ def f_modda(app):
         app.card("MODDA", f"{n}-MODDA", "Ma'lumot topildi")
 
 
-def c_moddalar_soni(app):
-    try:
-        d = load_dict("moddalar")
+def f_moddalar_soni():
+    from moddalar import moddalar
+    print("🇺🇿 O‘ZBEKISTON RESPUBLIKASI KONSTITUTSIYASI")
+    print("📚 MODDALAR RO‘YXATI")
+    print("-" * 60)
 
-        if not d:
-            app.say("Moddalar ro'yxati bo'sh!")
-            return
+    for raqam, matn in moddalar.items():
+        nom = matn.strip().split("\n")[0].strip()
+        print(f"{raqam}. {nom}")
 
-        soni = len(d)
-
-        # Moddalarni tartib bilan tayyorlash
-        royxat = sorted(
-            d.items(),
-            key=lambda item: (
-                0, int(str(item[0]))
-            ) if str(item[0]).isdigit() else (
-                1, str(item[0]).lower()
-            )
-        )
-
-        matn = [
-            "╔══════════════════════════════════════╗",
-            "          O'ZBEKISTON RESPUBLIKASI",
-            "              MODDALAR RO'YXATI",
-            "╚══════════════════════════════════════╝",
-            "",
-            f"JAMI MODDALAR SONI: {soni} TA",
-            "═" * 40,
-            ""
-        ]
-
-        for raqam, (nom, qiymat) in enumerate(royxat, 1):
-
-            # Modda nomini aniqlash
-            if isinstance(qiymat, dict):
-                modda_nomi = (
-                    qiymat.get("nomi")
-                    or qiymat.get("name")
-                    or qiymat.get("title")
-                    or qiymat.get("sarlavha")
-                    or str(nom)
-                )
-            else:
-                modda_nomi = str(qiymat).strip()
-
-            if str(nom).isdigit():
-                tartib = int(nom)
-            else:
-                tartib = raqam
-
-            matn.append(f"{tartib} - {modda_nomi}")
-
-        matn.extend([
-            "",
-            "═" * 40,
-            f"JAMI: {soni} TA MODDA"
-        ])
-
-        # Barcha moddalarni ekranga chiqarish
-        app.say("\n".join(matn))
-
-        # Aylanadigan shar tagidagi holografik karta
-        app.card(
-            "MODDALAR RO'YXATI",
-            str(soni),
-            f"Jami {soni} ta modda mavjud"
-        )
-
-    except ImportError:
-        app.say("moddalar.py fayli topilmadi!")
-
-    except Exception as e:
-        app.say(f"Moddalarni yuklashda xatolik: {e}")
+    print("-" * 60)
+    print(f"Jami moddalar: {len(moddalar)} ta")
 
 
 def f_valyuta(app):
