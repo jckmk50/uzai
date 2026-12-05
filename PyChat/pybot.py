@@ -340,7 +340,7 @@ def f_modda(app):
 
 
 
-def c_moddalar_soni(self):
+def c_moddalar_soni(app):
     from moddalar import moddalar
 
     natija = "🇺🇿 KONSTITUTSIYA MODDALARI\n\n"
