@@ -339,21 +339,6 @@ def f_modda(app):
         app.card("MODDA", f"{n}-MODDA", "Ma'lumot topildi")
 
 
-
-def c_moddalar_soni(app):
-    from moddalar import moddalar
-
-    natija = "🇺🇿 KONSTITUTSIYA MODDALARI\n\n"
-
-    for raqam, matn in moddalar.items():
-        nom = matn.strip().split("\n")[0].strip()
-        natija += f"{raqam}. {nom}\n"
-
-    natija += f"\nJami moddalar: {len(moddalar)} ta"
-
-    return natija
-
-
 def f_valyuta(app):
     cur = {"1": "UZS", "2": "USD", "3": "RUB"}
     menu = "1. UZS - So'm\n2. USD - Dollar\n3. RUB - Rubl"
