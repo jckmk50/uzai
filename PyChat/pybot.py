@@ -340,7 +340,7 @@ def f_modda(app):
 
 
 def c_moddalar_soni():
-    from moddalar import moddalar
+    import moddalar
     print("🇺🇿 O‘ZBEKISTON RESPUBLIKASI KONSTITUTSIYASI")
     print("📚 MODDALAR RO‘YXATI")
     print("-" * 60)
