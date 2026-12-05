@@ -461,5 +461,371 @@ moddalar = {
             Moddaning ahamiyati:
 
             Jamiyatda tenglik va adolatni ta'minlaydi. Kamsitishning oldini oladi hamda har bir insonning huquq va erkinliklarini himoya qiladi.
+            """,
+    20: """
+            Fuqaro va davlatning o‘zaro huquq va majburiyatlari, inson huquqlarining daxlsizligi.
+
+            Moddaning mazmuni:
+
+            O‘zbekiston Respublikasi fuqarosi va davlat bir-biriga nisbatan o‘zaro huquq va majburiyatlar bilan bog‘liqdir.
+
+            Insonning Konstitutsiya va qonunlarda mustahkamlab qo‘yilgan huquq va erkinliklari daxlsizdir hamda ulardan sud qarorisiz mahrum etishga yoki ularni cheklab qo‘yishga hech kim haqli emas.
+
+            Insonning huquq va erkinliklari bevosita amal qiladi. Insonning huquq va erkinliklari qonunlarning, davlat organlari, fuqarolarning o‘zini o‘zi boshqarish organlari, ularning mansabdor shaxslari faoliyatining mohiyati va mazmunini belgilaydi.
+
+            Davlat organlari tomonidan insonga nisbatan qo‘llaniladigan huquqiy ta’sir choralari mutanosiblik prinsipiga asoslanishi va qonunlarda nazarda tutilgan maqsadlarga erishish uchun yetarli bo‘lishi kerak.
+
+            Inson bilan davlat organlarining o‘zaro munosabatlarida yuzaga keladigan qonunchilikdagi barcha ziddiyatlar va noaniqliklar inson foydasiga talqin etiladi.
+
+            Moddaning oddiy tushuntirishi:
+
+            Bu modda davlat va fuqaro bir-biri oldida huquq va majburiyatlarga ega ekanligini bildiradi.
+
+            Har bir insonning Konstitutsiya va qonunlarda belgilangan huquqlari himoya qilinadi. Hech kim insonni sud qarorisiz o‘z huquqlaridan mahrum qila olmaydi.
+
+            Inson huquqlari to‘g‘ridan-to‘g‘ri amal qiladi. Ya'ni fuqaro o‘z huquqlaridan foydalanishi uchun boshqa qonun yoki ruxsatni kutishi shart emas.
+
+            Masalan, davlat idorasi fuqaroning huquqini asossiz ravishda cheklashi mumkin emas.
+
+            Davlat organlari insonlarga nisbatan qo‘llaydigan choralar sodir etilgan holatga mos bo‘lishi kerak. Kichik qoidabuzarlik uchun haddan tashqari og‘ir chora qo‘llash mumkin emas.
+
+            Agar fuqaro va davlat organi o‘rtasidagi qonunchilikda tushunmovchilik yoki noaniqlik yuzaga kelsa, bu holat inson foydasiga talqin qilinadi.
+
+            Moddaning ahamiyati:
+
+            Fuqarolarning huquqlarini davlat tomonidan himoya qilishni ta'minlaydi. Davlat organlarining mas'uliyatini oshiradi va inson manfaatlarini ustuvor qo‘yadi.
+            """,
+
+    21: """
+            Insonning o‘z shaxsini erkin rivojlantirish huquqi va huquqlarni cheklash shartlari.
+
+            Moddaning mazmuni:
+
+            Har bir inson o‘z shaxsini erkin kamol toptirish huquqiga ega. Hech kimga uning roziligisiz qonunchilikda belgilanmagan majburiyat yuklatilishi mumkin emas.
+
+            Inson o‘z huquq va erkinliklarini amalga oshirishda boshqa shaxslarning, jamiyat hamda davlatning huquqlari, erkinliklari va qonuniy manfaatlariga putur yetkazmasligi shart.
+
+            Insonning huquq va erkinliklari faqat qonunga muvofiq va faqat konstitutsiyaviy tuzumni, aholining sog‘lig‘ini, ijtimoiy axloqni, boshqa shaxslarning huquq va erkinliklarini himoya qilish, jamoat xavfsizligini hamda jamoat tartibini ta'minlash maqsadida zarur bo‘lgan doirada cheklanishi mumkin.
+
+            Moddaning oddiy tushuntirishi:
+
+            Bu modda har bir inson o‘z qobiliyatini rivojlantirish, bilim olish, kasb tanlash va o‘z hayotini mustaqil belgilash huquqiga ega ekanligini bildiradi.
+
+            Hech kimga qonunda ko‘rsatilmagan majburiyatni majburan yuklash mumkin emas.
+
+            Biroq inson o‘z erkinligidan foydalanayotganda boshqa insonlarning huquqlarini buzmasligi kerak.
+
+            Masalan, inson o‘z fikrini erkin bildirishi mumkin, lekin bu jarayonda boshqa insonlarni haqorat qilish yoki ularning sha'niga zarar yetkazish huquqiga ega emas.
+
+            Ayrim holatlarda inson huquqlari qonun asosida cheklanishi mumkin. Bunday cheklovlar jamoat xavfsizligi, sog‘liqni saqlash va boshqa insonlarning huquqlarini himoya qilish uchun zarur bo‘lishi kerak.
+
+            Moddaning ahamiyati:
+
+            Insonning erkin rivojlanishini ta'minlaydi. Shu bilan birga, jamiyatda tartib, xavfsizlik va boshqa insonlarning huquqlariga hurmatni mustahkamlaydi.
+            """,
+
+    22: """
+            O‘zbekiston Respublikasida yagona fuqarolikning mavjudligi.
+
+            Moddaning mazmuni:
+
+            O‘zbekiston Respublikasining butun hududida yagona fuqarolik o‘rnatiladi.
+
+            O‘zbekiston Respublikasining fuqaroligi, unga qanday asoslarda ega bo‘lganligidan qat'i nazar, hamma uchun tengdir.
+
+            Qoraqalpog‘iston Respublikasining fuqarosi ayni vaqtda O‘zbekiston Respublikasining fuqarosi hisoblanadi.
+
+            Fuqarolikka ega bo‘lish va uni yo‘qotish asoslari hamda tartibi qonun bilan belgilanadi.
+
+            Moddaning oddiy tushuntirishi:
+
+            Bu modda O‘zbekistonda yagona fuqarolik tizimi mavjudligini anglatadi.
+
+            Ya'ni mamlakatning qaysi hududida yashashidan qat'i nazar, O‘zbekiston fuqarolari bir xil fuqarolik maqomiga ega bo‘ladi.
+
+            Fuqarolik insonning davlat bilan huquqiy aloqasini bildiradi.
+
+            Masalan, Toshkentda yashaydigan fuqaro bilan Samarqand yoki Qoraqalpog‘istonda yashaydigan fuqaro O‘zbekiston fuqarosi sifatida teng huquqlarga ega.
+
+            Qoraqalpog‘iston Respublikasining fuqarosi ham bir vaqtning o‘zida O‘zbekiston Respublikasi fuqarosi hisoblanadi.
+
+            Fuqarolikni olish, o‘zgartirish yoki yo‘qotish tartibi qonunlar orqali belgilanadi.
+
+            Moddaning ahamiyati:
+
+            Mamlakat hududida fuqarolarning yagona huquqiy maqomini ta'minlaydi. Barcha fuqarolarning tengligini va davlat bilan huquqiy aloqasini mustahkamlaydi.
+            """,
+
+    23: """
+            O‘zbekiston Respublikasining o‘z fuqarolarini mamlakat ichida va xorijda himoya qilishi.
+
+            Moddaning mazmuni:
+
+            O‘zbekiston Respublikasi o‘z hududida ham, uning tashqarisida ham o‘z fuqarolarini himoya qilish va ularga homiylik ko‘rsatishni kafolatlaydi.
+
+            O‘zbekiston Respublikasi fuqarosi O‘zbekistondan tashqariga majburiy chiqarib yuborilishi yoki boshqa davlatga berib yuborilishi mumkin emas.
+
+            Davlat xorijda yashayotgan vatandoshlar bilan aloqalarni saqlab qolish hamda rivojlantirish to‘g‘risida xalqaro huquq normalariga muvofiq g‘amxo‘rlik qiladi.
+
+            Moddaning oddiy tushuntirishi:
+
+            Bu modda O‘zbekiston davlati o‘z fuqarolarini nafaqat mamlakat ichida, balki chet davlatlarda ham himoya qilishini bildiradi.
+
+            Agar O‘zbekiston fuqarosi boshqa mamlakatda muammoga duch kelsa, u O‘zbekistonning elchixonasi yoki konsulligiga murojaat qilishi mumkin.
+
+            O‘zbekiston fuqarosi o‘z davlatidan majburan chiqarib yuborilmaydi yoki boshqa davlatga topshirilmaydi.
+
+            Masalan, chet elda sayohat qilayotgan fuqaro hujjatlarini yo‘qotib qo‘ysa, O‘zbekiston konsulligi unga zarur yordam ko‘rsatishi mumkin.
+
+            Shuningdek, davlat xorijda yashayotgan vatandoshlar bilan aloqalarni saqlash va rivojlantirishga e'tibor beradi.
+
+            Moddaning ahamiyati:
+
+            O‘zbekiston fuqarolarining huquq va manfaatlarini xorijda ham himoya qiladi. Davlat va uning fuqarolari o‘rtasidagi aloqalarni mustahkamlaydi.
+            """,
+
+    24: """
+            O‘zbekiston hududida yashayotgan chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarning huquqlari.
+
+            Moddaning mazmuni:
+
+            O‘zbekiston Respublikasi hududidagi chet el fuqarolarining va fuqaroligi bo‘lmagan shaxslarning huquq va erkinliklari xalqaro huquq normalariga muvofiq ta'minlanadi. Ular O‘zbekiston Respublikasining Konstitutsiyasi, qonunlari va xalqaro shartnomalari bilan belgilangan burchlarni ado etadilar.
+
+            Moddaning oddiy tushuntirishi:
+
+            Bu modda O‘zbekistonda yashayotgan yoki vaqtincha bo‘lib turgan chet el fuqarolari hamda hech qaysi davlat fuqaroligiga ega bo‘lmagan insonlarning huquqlari himoya qilinishini bildiradi.
+
+            Ular ham qonun doirasida yashash, mehnat qilish, ta'lim olish va boshqa huquqlardan foydalanishlari mumkin.
+
+            Masalan, O‘zbekistonda tahsil olayotgan chet ellik talaba qonun bilan belgilangan tartibda ta'lim olish huquqiga ega.
+
+            Shu bilan birga, ular O‘zbekiston qonunlariga rioya qilishlari, jamoat tartibini saqlashlari va qonunlarda belgilangan majburiyatlarini bajarishlari kerak.
+
+            Moddaning ahamiyati:
+
+            O‘zbekistonda inson huquqlarining millati yoki fuqaroligidan qat'i nazar himoya qilinishini ta'minlaydi. Mamlakatda qonuniylik va insonparvarlik tamoyillarini mustahkamlaydi.
+            """,
+
+    25: """
+            Har bir insonning yashash huquqi va o‘lim jazosining taqiqlanishi.
+
+            Moddaning mazmuni:
+
+            Yashash huquqi har bir insonning ajralmas huquqidir va u qonun bilan muhofaza qilinadi. Inson hayotiga suiqasd qilish eng og‘ir jinoyatdir.
+
+            O‘zbekiston Respublikasida o‘lim jazosi taqiqlanadi.
+
+            Moddaning oddiy tushuntirishi:
+
+            Bu modda har bir inson yashash huquqiga ega ekanligini va uning hayoti davlat tomonidan himoya qilinishini bildiradi.
+
+            Inson hayoti eng oliy qadriyatlardan biri hisoblanadi. Hech kim boshqa insonning hayotiga noqonuniy ravishda tajovuz qilishga haqli emas.
+
+            Masalan, biror kishining hayotiga qasddan zarar yetkazish qonun bo‘yicha og‘ir jinoyat hisoblanadi.
+
+            O‘zbekistonda o‘lim jazosi qo‘llanilmaydi. Hatto eng og‘ir jinoyat sodir etgan shaxsga nisbatan ham o‘lim jazosi tayinlanishi mumkin emas.
+
+            Bu qoida inson hayotining qadrini va uning ajralmas huquq ekanligini ko‘rsatadi.
+
+            Moddaning ahamiyati:
+
+            Inson hayotini eng oliy qadriyat sifatida himoya qiladi. Zo‘ravonlik va inson hayotiga tajovuz qilishning oldini olishga xizmat qiladi.
+            """,
+    25: """
+            Har bir insonning yashash huquqi va o‘lim jazosining taqiqlanishi.
+
+            Moddaning mazmuni:
+
+            Yashash huquqi har bir insonning ajralmas huquqidir va u qonun bilan muhofaza qilinadi. Inson hayotiga suiqasd qilish eng og‘ir jinoyatdir.
+
+            O‘zbekiston Respublikasida o‘lim jazosi taqiqlanadi.
+
+            Moddaning oddiy tushuntirishi:
+
+            Bu modda har bir inson yashash huquqiga ega ekanligini va uning hayoti davlat tomonidan himoya qilinishini bildiradi.
+
+            Inson hayoti eng oliy qadriyatlardan biri hisoblanadi. Hech kim boshqa insonning hayotiga noqonuniy ravishda tajovuz qilishga haqli emas.
+
+            Masalan, biror kishining hayotiga qasddan zarar yetkazish qonun bo‘yicha og‘ir jinoyat hisoblanadi.
+
+            O‘zbekistonda o‘lim jazosi qo‘llanilmaydi. Hatto eng og‘ir jinoyat sodir etgan shaxsga nisbatan ham o‘lim jazosi tayinlanishi mumkin emas.
+
+            Bu qoida inson hayotining qadrini va uning ajralmas huquq ekanligini ko‘rsatadi.
+
+            Moddaning ahamiyati:
+
+            Inson hayotini eng oliy qadriyat sifatida himoya qiladi. Zo‘ravonlik va inson hayotiga tajovuz qilishning oldini olishga xizmat qiladi.
+            """,
+
+    26: """
+            Insonning sha'ni va qadr-qimmatining daxlsizligi, qiynoqlar va zo‘ravonlikning taqiqlanishi.
+
+            Moddaning mazmuni:
+
+            Insonning sha'ni va qadr-qimmati daxlsizdir. Hech narsa ularni kamsitish uchun asos bo‘lishi mumkin emas.
+
+            Hech kim qiynoqqa solinishi, zo‘ravonlikka, boshqa shafqatsiz, g‘ayriinsoniy yoki inson qadr-qimmatini kamsituvchi muomalaga yoxud jazoga duchor etilishi mumkin emas.
+
+            Hech kimda uning roziligisiz tibbiy va ilmiy tajribalar o‘tkazilishi mumkin emas.
+
+            Moddaning oddiy tushuntirishi:
+
+            Bu modda har bir insonning sha'ni, obro‘si va qadr-qimmati hurmat qilinishi kerakligini bildiradi.
+
+            Hech kimni haqorat qilish, kamsitish, qiynoqqa solish yoki unga nisbatan shafqatsiz munosabatda bo‘lish mumkin emas.
+
+            Inson qanday holatda bo‘lishidan qat'i nazar, uning insoniy qadr-qimmati hurmat qilinishi shart.
+
+            Masalan, huquqbuzarlikda gumon qilinayotgan shaxsni ham qiynoqqa solish yoki zo‘ravonlik qilish mumkin emas.
+
+            Shuningdek, insonning roziligisiz uning tanasida tibbiy yoki ilmiy tajribalar o‘tkazish taqiqlanadi.
+
+            Masalan, shifokor bemorning roziligisiz qonunda belgilangan istisnolardan tashqari, unga tibbiy tajriba o‘tkazishi mumkin emas.
+
+            Moddaning ahamiyati:
+
+            Insonning sha'ni va qadr-qimmatini himoya qiladi. Qiynoq, zo‘ravonlik va kamsitish holatlarining oldini olishga xizmat qiladi.
+            """,
+
+    27: """
+            Insonning erkinlik va shaxsiy daxlsizlik huquqi.
+
+            Moddaning mazmuni:
+
+            Har kim erkinlik va shaxsiy daxlsizlik huquqiga ega.
+
+            Hech kim qonunga asoslanmagan holda hibsga olinishi, ushlab turilishi, qamoqqa olinishi, qamoqda saqlanishi yoki uning ozodligi boshqacha tarzda cheklanishi mumkin emas.
+
+            Hibsga olishga, qamoqqa olishga va qamoqda saqlashga faqat sudning qaroriga ko‘ra yo‘l qo‘yiladi. Shaxs sudning qarorisiz qirq sakkiz soatdan ortiq muddat ushlab turilishi mumkin emas.
+
+            Shaxsni ushlash chog‘ida unga tushunarli tilda uning huquqlari va ushlab turilishi asoslari tushuntirilishi shart.
+
+            Moddaning oddiy tushuntirishi:
+
+            Bu modda har bir inson erkin yashash va shaxsiy daxlsizlik huquqiga ega ekanligini bildiradi.
+
+            Hech kimni qonuniy asoslarsiz ushlab turish, hibsga olish yoki qamoqqa joylashtirish mumkin emas.
+
+            Insonning erkinligini cheklash faqat qonunda belgilangan tartibda amalga oshirilishi kerak.
+
+            Masalan, biror kishi jinoyat sodir etganlikda gumon qilinsa, uni ushlab turish qonuniy asosga ega bo‘lishi shart.
+
+            Sud qarorisiz shaxsni 48 soatdan ortiq ushlab turish mumkin emas.
+
+            Shuningdek, inson ushlanganida unga nima sababdan ushlanganligi va qanday huquqlarga ega ekanligi o‘zi tushunadigan tilda tushuntirilishi kerak.
+
+            Moddaning ahamiyati:
+
+            Insonlarning noqonuniy hibsga olinishi va erkinligining asossiz cheklanishidan himoya qiladi. Shaxsiy erkinlik va qonuniylikni ta'minlaydi.
+            """,
+
+    28: """
+            Aybsizlik prezumpsiyasi va jinoyat sodir etganlikda ayblanayotgan shaxslarning huquqlari.
+
+            Moddaning mazmuni:
+
+            Jinoyat sodir etganlikda ayblanayotgan shaxs uning aybi qonunda nazarda tutilgan tartibda oshkora sud muhokamasi yo‘li bilan isbotlanmaguncha va sudning qonuniy kuchga kirgan hukmi bilan aniqlanmaguncha aybsiz deb hisoblanadi. Ayblanuvchiga o‘zini himoya qilish uchun barcha imkoniyatlar ta'minlanadi.
+
+            Aybdorlikka oid barcha shubhalar, agar ularni bartaraf etish imkoniyatlari tugagan bo‘lsa, gumon qilinuvchining, ayblanuvchining, sudlanuvchining yoki mahkumning foydasiga hal qilinishi kerak.
+
+            Gumon qilinuvchi, ayblanuvchi yoki sudlanuvchi o‘zining aybsizligini isbotlashi shart emas va istalgan vaqtda sukut saqlash huquqidan foydalanishi mumkin.
+
+            Hech kim o‘ziga va yaqin qarindoshlariga qarshi guvohlik berishga majbur emas.
+
+            Agar shaxsning o‘z aybini tan olganligi unga qarshi yagona dalil bo‘lsa, u aybdor deb topilishi yoki jazoga tortilishi mumkin emas.
+
+            Ozodlikdan mahrum etilgan shaxslar o‘ziga nisbatan insoniy muomalada bo‘linishi hamda inson shaxsiga xos bo‘lgan sha'ni va qadr-qimmati hurmat qilinishi huquqiga ega.
+
+            Shaxsning sudlanganligi va bundan kelib chiqadigan huquqiy oqibatlar uning qarindoshlari huquqlarini cheklash uchun asos bo‘lishi mumkin emas.
+
+            Moddaning oddiy tushuntirishi:
+
+            Bu modda aybsizlik prezumpsiyasi tamoyilini belgilaydi. Ya'ni insonning aybi sud tomonidan qonuniy tartibda isbotlanmaguncha u aybsiz hisoblanadi.
+
+            Biror kishini faqat gumon yoki taxmin asosida jinoyatchi deb hisoblash mumkin emas.
+
+            Masalan, biror shaxs o‘g‘irlikda gumon qilinsa, sud uning aybini isbotlovchi dalillarni ko‘rib chiqmaguncha u aybdor hisoblanmaydi.
+
+            Inson o‘zining aybsizligini isbotlashga majbur emas. U savollarga javob bermaslik va sukut saqlash huquqiga ham ega.
+
+            Hech kim o‘ziga yoki yaqin qarindoshlariga qarshi guvohlik berishga majbur qilinmaydi.
+
+            Agar insonning aybini tan olishi yagona dalil bo‘lsa, bu uning jazolanishi uchun yetarli hisoblanmaydi.
+
+            Bundan tashqari, jinoyat sodir etgan shaxsning oila a'zolari uning aybi sababli o‘z huquqlaridan mahrum qilinmasligi kerak.
+
+            Moddaning ahamiyati:
+
+            Adolatli sudlovni ta'minlaydi. Begunoh insonlarning nohaq jazolanishining oldini oladi va har bir shaxsning himoyalanish huquqini kafolatlaydi.
+            """,
+
+    29: """
+            Har bir insonning malakali yuridik yordam va advokat xizmatidan foydalanish huquqi.
+
+            Moddaning mazmuni:
+
+            Har kimga malakali yuridik yordam olish huquqi kafolatlanadi. Qonunda nazarda tutilgan hollarda yuridik yordam davlat hisobidan ko‘rsatiladi.
+
+            Har bir shaxs jinoyat protsessining har qanday bosqichida, shaxs ushlanganida esa uning harakatlanish erkinligi huquqi amalda cheklangan paytdan e'tiboran o‘z tanloviga ko‘ra advokat yordamidan foydalanish huquqiga ega.
+
+            Gumon qilinuvchi, ayblanuvchi yoki sudlanuvchi ayblovning mohiyati va asoslari to‘g‘risida xabardor qilinish, unga qarshi yoki uning foydasiga guvohlik berayotgan shaxslarning so‘roq qilinishini talab etish, tarjimon yordamidan foydalanish huquqiga ega.
+
+            Qonunni buzgan holda olingan dalillardan odil sudlovni amalga oshirish chog‘ida foydalanishga yo‘l qo‘yilmaydi.
+
+            Jinoyat uchun hukm qilingan har kim qonunda belgilangan tartibda hukmning yuqori turuvchi sud tomonidan qayta ko‘rib chiqilishi huquqiga, shuningdek afv etish yoki jazoni yengillashtirish to‘g‘risida iltimos qilish huquqiga ega.
+
+            Huquqbuzarliklardan jabrlanganlarning huquqlari qonun bilan muhofaza qilinadi. Davlat jabrlanganlarga himoyalanishni va odil sudlovdan foydalanishni ta'minlaydi, ularga yetkazilgan zararning o‘rni qoplanishi uchun shart-sharoitlar yaratadi.
+
+            Moddaning oddiy tushuntirishi:
+
+            Bu modda har bir inson qonuniy masalalarda malakali huquqiy yordam olish huquqiga ega ekanligini bildiradi.
+
+            Inson jinoyatda gumon qilinsa yoki ayblansa, o‘z huquqlarini himoya qilish uchun advokat yollashi mumkin.
+
+            Qonunda belgilangan ayrim holatlarda advokat xizmatlari davlat hisobidan taqdim etiladi.
+
+            Masalan, biror shaxs huquqni muhofaza qiluvchi organlar tomonidan ushlanganida, u darhol advokat yordamidan foydalanish huquqiga ega.
+
+            Agar inson davlat tilini yoki ish yuritilayotgan tilni tushunmasa, unga tarjimon yordami ko‘rsatilishi mumkin.
+
+            Qonunga zid yo‘l bilan olingan dalillardan sudda foydalanish mumkin emas.
+
+            Shuningdek, sud tomonidan hukm qilingan inson yuqori turuvchi sudga murojaat qilib, hukmni qayta ko‘rib chiqishni so‘rashi mumkin.
+
+            Jinoyat yoki huquqbuzarlikdan jabrlangan insonlar ham davlat tomonidan himoya qilinadi va ularga yetkazilgan zararni qoplash uchun sharoit yaratiladi.
+
+            Moddaning ahamiyati:
+
+            Har bir insonning qonuniy himoyalanish huquqini ta'minlaydi. Sud jarayonlarida adolatni mustahkamlaydi va jabrlanganlarning huquqlarini himoya qiladi.
+            """,
+
+    30: """
+            Qonunlarning rasman e'lon qilinishi va bir jinoyat uchun takroran hukm qilmaslik prinsipi.
+
+            Moddaning mazmuni:
+
+            Hech kim rasmiy e'lon qilinmagan qonun asosida hukm qilinishi, jazoga tortilishi, mol-mulkidan yoki biron-bir huquqidan mahrum etilishi mumkin emas.
+
+            Hech kim ayni bir jinoyat uchun takroran hukm qilinishi mumkin emas.
+
+            Moddaning oddiy tushuntirishi:
+
+            Bu modda har bir inson faqat rasman e'lon qilingan qonunlarga asoslanib javobgarlikka tortilishi mumkinligini bildiradi.
+
+            Ya'ni fuqarolar o‘zlariga nisbatan qanday qonunlar amal qilishini bilish imkoniyatiga ega bo‘lishlari kerak.
+
+            Rasmiy e'lon qilinmagan qonun asosida insonni jazolash yoki uning mol-mulkini tortib olish mumkin emas.
+
+            Masalan, yangi qonun rasman e'lon qilinmagan bo‘lsa, davlat organlari ushbu qonunga asoslanib fuqaroni jazolay olmaydi.
+
+            Shuningdek, bir inson aynan bir jinoyat uchun takroran hukm qilinishi mumkin emas.
+
+            Masalan, shaxs muayyan jinoyati uchun qonuniy kuchga kirgan sud hukmi bilan jazolangan bo‘lsa, ayni shu jinoyat uchun uni yana qayta hukm qilish mumkin emas.
+
+            Bu qoida insonlarni adolatsiz jazolash va bir jinoyat uchun qayta-qayta javobgarlikka tortishning oldini oladi.
+
+            Moddaning ahamiyati:
+
+            Qonun ustuvorligini va huquqiy aniqlikni ta'minlaydi. Fuqarolarni noqonuniy jazolashdan himoya qiladi hamda sud adolatini mustahkamlaydi.
             """
 }
