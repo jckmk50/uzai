@@ -339,18 +339,19 @@ def f_modda(app):
         app.card("MODDA", f"{n}-MODDA", "Ma'lumot topildi")
 
 
-def c_moddalar_soni():
-    import moddalar
-    print("🇺🇿 O‘ZBEKISTON RESPUBLIKASI KONSTITUTSIYASI")
-    print("📚 MODDALAR RO‘YXATI")
-    print("-" * 60)
+
+def c_moddalar_soni(self):
+    from moddalar import moddalar
+
+    natija = "🇺🇿 KONSTITUTSIYA MODDALARI\n\n"
 
     for raqam, matn in moddalar.items():
         nom = matn.strip().split("\n")[0].strip()
-        print(f"{raqam}. {nom}")
+        natija += f"{raqam}. {nom}\n"
 
-    print("-" * 60)
-    print(f"Jami moddalar: {len(moddalar)} ta")
+    natija += f"\nJami moddalar: {len(moddalar)} ta"
+
+    return natija
 
 
 def f_valyuta(app):
