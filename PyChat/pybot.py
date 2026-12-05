@@ -339,7 +339,7 @@ def f_modda(app):
         app.card("MODDA", f"{n}-MODDA", "Ma'lumot topildi")
 
 
-def f_moddalar_soni():
+def c_moddalar_soni():
     from moddalar import moddalar
     print("🇺🇿 O‘ZBEKISTON RESPUBLIKASI KONSTITUTSIYASI")
     print("📚 MODDALAR RO‘YXATI")
